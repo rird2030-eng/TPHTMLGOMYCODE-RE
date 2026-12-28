@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ 
+    <header>
+        <header class="site-header">
+    <a class="logo" href="#accueil">PROCESSCODE</a>
+ 
+    <nav>
+        <ul>
+            <li><a href="#apropos">À propos</a></li>
+            <li><a href="#activites">Activités</a></li>
+            <li><a href="#planning">Planning</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+    </header>
+ 
+    <main>
+        <section class="hero" id="accueil">
+    <p class="intro">Vive la vie étudiante qui commence ici</p>
+    <h2>Bienvenue à PROCESSCODE</h2>
+    <p>Découvrez les activités, les événements et les ressources de votre campus.</p>
+    <a class="btn" href="#contact">Nous contacter</a>
+</section>
+
+<section id="apropos" class="section">
+    <h2>À propos du campus</h2>
+ 
+    <div class="about-layout">
+        <img src="images/campus.jpg" alt="Vue du campus">
+        <div>
+            <p>PROCESSCODE rassemble tout ce dont vs aurez besoin pour profiter de la vie étudiante.</p>
+            <p>Venez participer aux clubs, découvrez de nouvelles activités et rencontrez d'autres étudiants.</p>
+            <a href="https://www.arte.tv/fr/">lien utile de culture</a>
+        </div>
+    </div>
+</section>
+
+<section id="activites" class="section">
+    <h2>Nos activités</h2>
+ 
+    <div class="cards">
+        <article class="card">
+            <h3>Club informatique</h3>
+            <p>Ateliers de programmation, web et IA.</p>
+        </article>
+ 
+        <article class="card">
+            <h3>Club sportif</h3>
+            <p>Des activités pour bouger et travailler en équipe.</p>
+        </article>
+ 
+        <article class="card">
+            <h3>Club créativité</h3>
+            <p>Design, photographie et projets créatifs.</p>
+        </article>
+
+        <article class="card">
+            <h3>Entrepreneuriat financier</h3>
+            <p>Événements financiers et échanges internationaux.</p>
+        </article>  
+
+
+
+    </div>
+</section>
+
+<section class="section">
+    <h2>Prochains événements à la faculté   </h2>
+    <ul class="event-list">
+        <li><strong>Atelier HTML/CSS</strong> – Lundi à 10h</li>
+        <li><strong>Journée sportive</strong> – Mercredi à 14h</li>
+        <li><strong>Rencontre des clubs</strong> – Vendredi à 9h</li>
+        <li><strong>Conférence sur l'entrepreneuriat financier </strong> – Samedi à 10h</li>
+    </ul>
+</section>
+ 
+<section id="planning" class="section">
+    <h2>Planning de la semaine</h2>
+    <table>
+        <thead>
+            <tr><th>Jour</th><th>Activité</th><th>Horaire</th></tr>
+        </thead>
+        <tbody>
+            <tr><td>Lundi</td><td>Atelier Web</td><td>10h – 12h</td></tr>
+            <tr><td>Mercredi</td><td>Sport</td><td>14h – 16h</td></tr>
+            <tr><td>Jeudi</td><td>Conférence</td><td>16h – 17h</td></tr>
+            <tr><td>Vendredi</td><td>Club créativité</td><td>9h – 11h</td></tr>
+        </tbody>
+    </table>
+</section>
+
+<section id="contact" class="section">
+    <h2>Contact et inscription</h2>
+ 
+    <form>
+        <label for="name">Nom complet</label>
+        <input type="text" id="name" name="name" placeholder="Votre nom" required>
+ 
+        <label for="email">Adresse e-mail</label>
+        <input type="email" id="email" name="email" placeholder="exemple@email.com" required>
+ 
+        <label for="club">Club souhaité</label>
+        <select id="club" name="club">
+            <option value="">Choisir un club</option>
+            <option value="informatique">Club informatique</option>
+            <option value="sport">Club sportif</option>
+            <option value="creativite">Club créativité</option>
+            <option value="club robotique">Club robotique</option>
+        </select>
+ 
+        <label for="message">Votre message</label>
+        <textarea id="message" name="message" rows="4"></textarea>
+
+        <label for="telephone">Numéro de téléphone</label>
+        <input type="tel" id="telephone" name="telephone" placeholder="Votre numéro de téléphone">
+
+        <label for="newsletter">
+            <input type="checkbox" id="newsletter" name="newsletter">
+            Je souhaite recevoir la newsletter
+        <button type="submit">Envoyer</button>
+    </form>
+    <p>Formulaire de démonstration : aucun serveur ne reçoit les données.</p>
+</section>
+
+
+
+        <p>Bienvenue sur notre site étudiant !</p>
+      
+    </main>
+ 
+    <footer>
+        <p>© 2026 Campus Hub</p>
+    </footer>
+ 
+</body>
+</html>
