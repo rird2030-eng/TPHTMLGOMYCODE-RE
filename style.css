@@ -69,8 +69,25 @@ nav a {
     width: 95%;
     max-width: 1100px;
     margin: 45px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;      
 }
  
+.conteneur-video {
+  max-width: 800px; /* Largeur maximale sur grand écran */
+  margin: 0 auto;   /* Centre la vidéo sur la page */
+}
+
+.conteneur-video iframe {
+  width: 100%;             /* Prend toute la largeur disponible */
+  aspect-ratio: 16 / 9;    /* Maintient le format vidéo classique */
+  border: none;            /* Supprime la bordure par défaut */
+  border-radius: 12px;     /* Arrondit les angles (optionnel) */
+  box-shadow: 0 4px 12px rgba(69, 6, 6, 0.15); /* Ajoute une ombre (optionnel) */
+}
+
+
 .section h2 {
     color: #14264e;
     border-bottom: 3px solid #e63946;
